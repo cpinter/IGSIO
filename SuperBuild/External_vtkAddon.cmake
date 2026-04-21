@@ -23,7 +23,7 @@ else()
   set(IGSIO_vtkAddon_SRC_DIR ${CMAKE_BINARY_DIR}/vtkAddon CACHE INTERNAL "Path to store vtkAddon contents.")
   set(IGSIO_vtkAddon_PREFIX_DIR ${CMAKE_BINARY_DIR}/vtkAddon-prefix CACHE INTERNAL "Path to store vtkAddon prefix data.")
   set(IGSIO_vtkAddon_INSTALL_DIR ${CMAKE_BINARY_DIR}/vtkAddon-install CACHE INTERNAL "Path to store vtkAddon install tree.")
-  set(IGSIO_vtkAddon_DIR ${CMAKE_BINARY_DIR}/vtkAddon-install/lib/cmake/vtkAddon CACHE INTERNAL "Path to vtkAddon CMake config.")
+  set(IGSIO_vtkAddon_DIR ${CMAKE_BINARY_DIR}/vtkAddon-bin CACHE INTERNAL "Path to vtkAddon CMake config.")
 
   if(WIN32)
     set(ep_common_cxx_flags

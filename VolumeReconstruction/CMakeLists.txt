@@ -34,6 +34,7 @@ set(${PROJECT_NAME}_INCLUDE_DIRS
 set(${PROJECT_NAME}_LIBS
   vtkIGSIOCommon
   vtkSequenceIO
+  ${IGSIO_VTK_PREFIX}IOLegacy
   )
 
 set(${PROJECT_NAME}_LIBS_PRIVATE
